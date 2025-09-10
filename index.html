@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Captação de Imóveis - Karioca Imóveis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #006400;
+        }
+        
+        form {
+            max-width: 700px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            background-color: #006400;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background-color: #004d00;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Formulário de Captação de Imóveis</h1>
+    <form action="https://formsubmit.co/joseluizdias.silva@gmail.com" method="POST">
+        <!-- Sobre o Imóvel -->
+        <label>Qual o tipo do imóvel?</label>
+        <select name="tipo_imovel" required>
+            <option value="Casa">Casa</option>
+            <option value="Apartamento">Apartamento</option>
+            <option value="Cobertura">Cobertura</option>
+            <option value="Sala Comercial">Sala Comercial</option>
+        </select>
+
+        <label>Metragem construída e do terreno:</label>
+        <input type="text" name="metragem" required>
+
+        <label>Quartos, suítes, banheiros e vagas de garagem:</label>
+        <textarea name="quartos_info" rows="3" required></textarea>
+
+        <label>Áreas adicionais (lazer, varanda, quintal, piscina, churrasqueira):</label>
+        <textarea name="areas_adicionais" rows="3"></textarea>
+
+        <label>O imóvel já está mobiliado?</label>
+        <select name="mobiliado">
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+
+        <label>Diferenciais (vista, acabamento, localização):</label>
+        <textarea name="diferenciais" rows="3"></textarea>
+
+        <!-- Documentação e Negociação -->
+        <label>O imóvel está quitado e com documentação regularizada?</label>
+        <select name="documentacao">
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+
+        <label>Existe financiamento em andamento?</label>
+        <select name="financiamento">
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+
+        <label>Qual o valor pretendido para venda/locação?</label>
+        <input type="text" name="valor">
+
+        <label>Aceita propostas, financiamento ou permuta?</label>
+        <textarea name="condicoes_negociacao" rows="3"></textarea>
+
+        <label>Já trabalhou com outro corretor ou imobiliária?</label>
+        <select name="outro_corretor">
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+
+        <!-- Expectativas -->
+        <label>Em quanto tempo gostaria de vender ou alugar?</label>
+        <input type="text" name="tempo_venda">
+
+        <label>Maior preocupação nesse processo (tempo, valor, segurança):</label>
+        <textarea name="preocupacao" rows="3"></textarea>
+
+        <label>Gostaria de receber relatórios periódicos?</label>
+        <select name="relatorios">
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+
+        <button type="submit">Enviar Respostas</button>
+    </form>
+</body>
+
+</html>
